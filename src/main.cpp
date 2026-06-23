@@ -1,5 +1,9 @@
 #include <M5Unified.h>
 
+/**
+ * @brief la fonction de config
+ * 
+ */
 void setup() {
     auto cfg = M5.config();
 
