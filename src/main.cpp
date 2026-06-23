@@ -10,7 +10,7 @@ void setup() {
     disp.setTextSize(2);
     disp.setTextColor(TFT_YELLOW);
     disp.setCursor(80, 0);
-    disp.println("Hello World !");
+    disp.println("Hello The World !");
 }
 
 void loop() {
